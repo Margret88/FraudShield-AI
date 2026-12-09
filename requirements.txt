@@ -1,0 +1,7 @@
+xgboost
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+gradio==5.49.1
